@@ -1,6 +1,39 @@
-# My Assessment Application
+# Investment App
 
 An Android application that demonstrates a three-screen investment portfolio management system with API integration.
+
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Material Design](https://img.shields.io/badge/Material%20Design-757575?style=for-the-badge&logo=material-design&logoColor=white)](https://material.io/)
+
+## 📱 Screenshots
+
+*Coming soon - Add screenshots of your app here*
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Android Studio Arctic Fox or later
+- Android SDK 28 or higher
+- Java 11 or higher
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/abyeadfaisal/Investment-App.git
+```
+
+2. Open the project in Android Studio
+
+3. Build and run the app:
+```bash
+./gradlew assembleDebug
+```
+
+### Login Credentials
+- **Username:** `Abyead Faisal`
+- **Password:** `8098828`
 
 ## Features
 
@@ -91,13 +124,96 @@ The app displays 7 different types of investment entities:
 - Responsive design for different screen sizes
 - Proper spacing and typography
 
-## Best Practices Implemented
+## 🏗️ Project Structure
 
-- View Binding for type-safe view access
-- MVVM architecture with ViewModels
-- LiveData for reactive UI updates
-- Proper error handling and user feedback
-- Material Design guidelines compliance
-- Clean separation of concerns
-- Parcelable data classes for intent extras
+```
+app/
+├── src/main/java/com/example/myassssmentapplication/
+│   ├── LoginActivity.kt              # Login screen with API integration
+│   ├── DashboardActivity.kt          # Main dashboard with RecyclerView
+│   ├── DetailsActivity.kt            # Detailed view of investment entities
+│   ├── model/
+│   │   └── Entity.kt                 # Data model for investment entities
+│   ├── ui/
+│   │   └── EntityAdapter.kt          # RecyclerView adapter
+│   ├── viewmodel/
+│   │   └── DashboardViewModel.kt     # MVVM ViewModel
+│   └── ApiService.kt                 # Retrofit API service
+├── src/main/res/
+│   ├── layout/                       # XML layouts
+│   ├── values/                       # Colors, strings, themes
+│   └── drawable/                     # Icons and graphics
+└── build.gradle.kts                  # App-level build configuration
+```
+
+## 🛠️ Technologies Used
+
+- **Language:** Kotlin
+- **Architecture:** MVVM (Model-View-ViewModel)
+- **UI Framework:** Android Views with Material Design
+- **Networking:** Retrofit 2
+- **Async Operations:** Kotlin Coroutines
+- **Data Binding:** View Binding
+- **Dependency Injection:** Manual (can be upgraded to Hilt)
+- **Build System:** Gradle with Kotlin DSL
+
+## 📋 API Integration
+
+The app integrates with a REST API for authentication:
+- **Endpoint:** `POST /sydney/auth`
+- **Request:** `LoginRequest(username, password)`
+- **Response:** `LoginResponse(keypass)`
+- **Validation:** Requires keypass = "Investment" for access
+
+## 🎨 Design System
+
+- **Material Design 3** components throughout
+- **Custom color scheme** with semantic colors
+- **Card-based layouts** with elevation
+- **Responsive design** for different screen sizes
+- **Proper spacing and typography**
+
+## 🧪 Testing
+
+- Unit tests included in `src/test/`
+- Instrumented tests in `src/androidTest/`
+- Run tests with: `./gradlew test`
+
+## 📦 Build Variants
+
+- **Debug:** Development build with debugging enabled
+- **Release:** Production build (configure signing for distribution)
+
+## 🚀 Deployment
+
+1. **Debug APK:** `./gradlew assembleDebug`
+2. **Release APK:** `./gradlew assembleRelease` (requires signing configuration)
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature-name`
+3. Commit changes: `git commit -m "Add feature"`
+4. Push to branch: `git push origin feature-name`
+5. Submit a pull request
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 👨‍💻 Author
+
+**Abyead Faisal**
+- GitHub: [@abyeadfaisal](https://github.com/abyeadfaisal)
+
+## 🙏 Acknowledgments
+
+- Material Design guidelines
+- Android development best practices
+- Kotlin coroutines documentation
+- Retrofit library
+
+---
+
+⭐ **Star this repository if you found it helpful!**
 
